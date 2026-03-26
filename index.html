@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DELTA_WAR_ROOM_V2</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="webOSTVjs-1.2.4/webOSTV.js"></script>
+</head>
+<body>
+    <div class="scanline"></div>
+    
+    <header>
+        <div class="glitch" data-text="DELTA_WAR_ROOM_v5.5">DELTA_WAR_ROOM_v5.5</div>
+        <div id="clock">00:00:00</div>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="stat-group">
+                <div class="stat-card" id="card-model" tabindex="1">
+                    <label>HARDWARE</label>
+                    <div class="value" id="model-name">DISCONNECTED</div>
+                </div>
+                <div class="stat-card" id="card-os" tabindex="2">
+                    <label>OS_VERSION</label>
+                    <div class="value" id="os-version">DETECTING...</div>
+                </div>
+                <div class="stat-card" id="card-net" tabindex="3">
+                    <label>CONNECTION</label>
+                    <div class="value" id="net-status">SCANNING...</div>
+                </div>
+            </div>
+
+            <div class="health-monitor">
+                <div class="label">SYSTEM_INTEGRITY</div>
+                <div class="bar-wrap">
+                    <div class="bar-label"><span>CPU_LOAD</span><span id="cpu-val">0%</span></div>
+                    <div class="bar-bg"><div id="cpu-bar" class="bar-fill"></div></div>
+                </div>
+                <div class="bar-wrap">
+                    <div class="bar-label"><span>MEM_USED</span><span id="mem-val">0%</span></div>
+                    <div class="bar-bg"><div id="mem-bar" class="bar-fill"></div></div>
+                </div>
+                <div class="bar-wrap">
+                    <div class="bar-label"><span>TRAFFIC_IN</span><span id="net-in-val">0 Mbps</span></div>
+                    <div class="bar-bg"><div id="net-in-bar" class="bar-fill"></div></div>
+                </div>
+                <div class="bar-wrap">
+                    <div class="bar-label"><span>TRAFFIC_OUT</span><span id="net-out-val">0 Mbps</span></div>
+                    <div class="bar-bg"><div id="net-out-bar" class="bar-fill" style="background: #0088ff; box-shadow: 0 0 10px #0088ff;"></div></div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="log-container">
+                <div class="label">SECURE_TRANS_LOG</div>
+                <div id="log-output"></div>
+            </div>
+        </main>
+
+        <aside class="radar-panel">
+            <div class="label">GLOBAL_SURVEILLANCE</div>
+            <div class="radar-wrap">
+                <canvas id="radar-canvas" width="240" height="240"></canvas>
+            </div>
+            <div class="stat-card" style="margin-top: 20px; width: 100%;">
+                <label>THREAT_LEVEL</label>
+                <div class="value" style="color: #ff0000; text-shadow: 0 0 10px #ff0000;">STABLE</div>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="ticker-wrap">
+        <div class="ticker-label">GLOBAL_INTEL_FEED</div>
+        <div class="ticker" id="news-ticker">ESTABLISHING ENCRYPTED UPLINK...</div>
+    </footer>
+
+    <script src="extracted_data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

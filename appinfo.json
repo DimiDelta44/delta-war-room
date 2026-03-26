@@ -1,0 +1,10 @@
+{
+    "id": "com.delta.warroom.v2",
+    "version": "2.0.0",
+    "vendor": "Delta",
+    "type": "web",
+    "main": "index.html",
+    "title": "DELTA_WAR_ROOM_V2",
+    "icon": "icon.png",
+    "uiRevision": 2
+}
